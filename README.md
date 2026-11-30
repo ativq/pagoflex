@@ -37,3 +37,29 @@ Para ejecutar las pruebas unitarias:
 ```bash
 ./gradlew test
 ```
+
+CUENTAS
+
+5 Usuarios Finales:
+
+crojas@correo.ejemplo (RUT: 15.834.207-3) — Camila Rojas
+lmunoz@correo.ejemplo (RUT: 12.476.318-5) — Luis Muñoz
+rcontreras@correo.ejemplo (RUT: 6.893.541-5) — Rosa Contreras
+msoto@correo.ejemplo (RUT: 21.045.873-5) — Matías Soto
+fgodoy@correo.ejemplo (RUT: 17.562.904-1) — Fernanda Godoy
+
+5 Agentes PagoFlex:
+
+alagos@pagoflex.ejemplo (RUT: 16.248.317-K) — Andrés Lagos
+dortiz@pagoflex.ejemplo (RUT: 18.352.091-1) — Daniela Ortiz
+rsalinas@pagoflex.ejemplo (RUT: 13.907.264-2) — Ricardo Salinas
+vparedes@pagoflex.ejemplo (RUT: 17.781.435-0) — Valentina Paredes
+tvidal@pagoflex.ejemplo (RUT: 19.564.028-9) — Tomás Vidal
+
+5 Ejecutivos de Empresas:
+
+psaavedra@altosmaipo.ejemplo (RUT: 14.629.853-2) — Paula Saavedra (Altos del Maipo)
+mfuentes@bosquenativo.ejemplo (RUT: 11.853.720-3) — Marco Fuentes (Colegio Bosque Nativo)
+chenriquez@creditoandino.ejemplo (RUT: 15.370.946-7) — Claudia Henríquez (Crédito Andino)
+fmorales@creditoandino.ejemplo (RUT: 17.095.482-3) — Felipe Morales (Crédito Andino)
+mleiva@plazaoriente.ejemplo (RUT: 12.584.396-4) — Mónica Leiva (Arriendos Plaza Oriente)
