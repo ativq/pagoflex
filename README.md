@@ -40,6 +40,8 @@ Para ejecutar las pruebas unitarias:
 
 CUENTAS
 
+CLAVE DE TODAS LAS CUENTAS: admin123
+
 5 Usuarios Finales:
 
 crojas@correo.ejemplo (RUT: 15.834.207-3) — Camila Rojas
